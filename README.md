@@ -6,6 +6,7 @@ This project presents an interactive Sales & Customer Analytics Dashboard for Ny
 
 The dashboard provides insights into sales performance, customer acquisition, repeat customers, customer retention, and marketing channel effectiveness. It helps analyze customer purchasing patterns and understand how different channels and offers contribute to customer engagement.
 
+
 **Dashboard Highlights**
 
 The dashboard includes the following key performance indicators (KPIs):
